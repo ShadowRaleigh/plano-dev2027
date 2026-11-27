@@ -1,15 +1,16 @@
 # Lista de requisitos
 
-Versão de 27/11/2026. Deriva do mapa em `pesquisa-curriculos/00-mapa-de-requisitos.md`; os códigos (A1, J2...) são os mesmos, e lá está a evidência de cada item.
+Versão de 27/11/2026, revista no mesmo dia com os ajustes de alvo para engine, linguagem e arte. Deriva do mapa em `pesquisa-curriculos/00-mapa-de-requisitos.md`; os códigos (A1, J2...) são os mesmos, e lá está a evidência de cada item.
 
 ## Perfil a que a lista serve
 
 Desenvolvedor generalista que pretende fundar o próprio estúdio com pouco capital:
 
 - forte em programação e em design de sistemas e de níveis;
-- capaz de construir uma engine própria e uma linguagem própria como peças de portfólio;
+- com domínio de desenvolvimento de engine e de ferramentas, para que o estúdio trabalhe, no longo prazo, numa engine interna;
+- capaz de criar linguagens próprias para uso no dia a dia: uma transpilada para C ou C++ e uma interpretada para iteração rápida;
 - capaz de gerir a produção, o dinheiro e a comunicação do estúdio;
-- arte e áudio terceirizados ou comprados, com conhecimento suficiente para dirigir e integrar.
+- arte e áudio terceirizados ou comprados, com gosto formado para decidir o que combina com o jogo e conhecimento para integrar.
 
 A referência é a trilha híbrida (o curso de Computer Science and Game Design do DigiPen), estendida com compiladores, negócio e marketing.
 
@@ -23,7 +24,7 @@ A referência é a trilha híbrida (o curso de Computer Science and Game Design 
 
 ## Tamanho da lista
 
-São 103 itens de conhecimento e 6 degraus de projeto. Como formação, isso equivale a um bacharelado híbrido de quatro anos, mais a cadeia de compiladores (na UnB, três disciplinas que desembocam no 7º período), mais negócio e marketing. A lista é o destino de vários anos, não o conteúdo de 2027. O diagnóstico vai mostrar quanto dela você já tem, e o plano de 2027 escolhe por onde começar.
+São 106 itens de conhecimento e 6 degraus de projeto. Como formação, isso equivale a um bacharelado híbrido de quatro anos, mais a cadeia de compiladores (na UnB, três disciplinas que desembocam no 7º período), mais negócio e marketing. A lista é o destino de vários anos, não o conteúdo de 2027. O diagnóstico vai mostrar quanto dela você já tem, e o plano de 2027 escolhe por onde começar.
 
 ## 1. Programação: base
 
@@ -44,10 +45,10 @@ A7 fica em Competência porque é pré-requisito de compiladores e de engine nos
 | Código | Requisito | Alvo |
 |---|---|---|
 | B1 | C e C++: ponteiros, alocação, templates, biblioteca padrão | Domínio |
-| B2 | Memória e desempenho: cache, layout de dados, profiling | Competência |
-| B3 | Concorrência | Noção |
+| B2 | Memória e desempenho: cache, layout de dados, profiling | Domínio |
+| B3 | Concorrência | Competência |
 
-B1 é Domínio por causa da engine própria: C++ é a linguagem de quase todos os cursos de engine.
+O bloco inteiro sobe por causa da engine própria: C++ é a linguagem de quase todos os cursos de engine, e desempenho é a razão de existir de uma engine interna.
 
 ## 3. Matemática e física
 
@@ -99,7 +100,7 @@ H1 é requisito mesmo com engine própria no plano: todas as escolas entregam os
 | E1 | Gráficos 2D: rasterização, transformações, sprites | Competência |
 | E2 | Pipeline 3D: transformações, câmera, rasterização | Competência |
 | E3 | GPU e shaders | Competência |
-| E4 | Estruturas espaciais e culling | Noção |
+| E4 | Estruturas espaciais e culling | Competência |
 | E5 | Animação: keyframes, cinemática inversa | Noção |
 
 ## 7. Engine própria
@@ -107,34 +108,43 @@ H1 é requisito mesmo com engine própria no plano: todas as escolas entregam os
 | Código | Requisito | Alvo |
 |---|---|---|
 | T1 | Game loop e tempo | Domínio |
-| T2 | Modelo de objetos: componentes, ECS, grafo de cena | Competência |
-| T3 | Renderização 2D sobre OpenGL ou similar | Competência |
-| T3 | Renderização 3D | Noção |
+| T2 | Modelo de objetos: componentes, ECS, grafo de cena | Domínio |
+| T3 | Renderização 2D sobre OpenGL ou similar | Domínio |
+| T3 | Renderização 3D | Competência |
 | T4 | Física e colisão | Competência |
 | T5 | Áudio | Competência |
-| T6 | Input | Competência |
-| T7 | Gerência de recursos e serialização | Competência |
-| T8 | Scripting embutido | Competência |
+| T6 | Input | Domínio |
+| T7 | Gerência de recursos e serialização | Domínio |
+| T8 | Scripting embutido | Domínio |
 | T9 | Rede | Noção |
-| T10 | Ferramentas e editor | Noção |
-| T11 | Memória, multithreading, jobs | Noção |
+| T10 | Ferramentas e editor | Domínio |
+| T11 | Memória, multithreading, jobs | Competência |
 
-O alvo é uma engine 2D na qual você termina um jogo, que é o formato de NC State, Pomona e, segundo fontes não oficiais, da disciplina de jogos da UnB. T8 está em Competência porque é onde a linguagem própria pode se encaixar.
+O alvo de longo prazo é uma engine interna de nível comercial, feita para as necessidades do estúdio e não de propósito geral. O modelo de objetos (T2) e as ferramentas (T10) estão em Domínio porque são as duas razões que você deu para ter engine própria: escolher o paradigma em vez de herdar o da engine, e ter ferramentas sob medida.
 
-## 8. Linguagem própria
+O primeiro degrau continua sendo o dos cursos pesquisados: uma engine 2D na qual você termina um jogo. T8 é onde a linguagem interpretada se encaixa.
+
+## 8. Linguagens próprias
 
 | Código | Requisito | Alvo |
 |---|---|---|
-| S1 | Conceitos de linguagens: escopo, tipagem, paradigmas | Competência |
+| S1 | Conceitos de linguagens: escopo, tipagem, paradigmas | Domínio |
 | S2 | Linguagens formais: regulares, livres de contexto, gramáticas | Competência |
 | S3 | Análise léxica e sintática | Domínio |
 | S4 | Análise semântica e sistemas de tipos | Competência |
 | S5 | Interpretadores | Domínio |
-| S6 | Representação intermediária e geração de código | Noção |
+| S6 | Geração de código C ou C++ a partir da árvore sintática (transpilação) | Competência |
+| S6 | Geração de código de máquina | Noção |
 | S7 | Otimização | Noção |
 | S8 | Ambiente de execução e coleta de lixo | Competência |
+| S9 | Interoperabilidade com bibliotecas C e C++ | Competência |
+| S10 | Ferramentas da linguagem: mensagens de erro, depuração, integração com editor | Competência |
 
-O alvo é uma linguagem interpretada, completa e documentada. Compilar para código de máquina com otimização (S6, S7) é o que os cursos de compiladores fazem em um semestre inteiro de dedicação e fica em Noção.
+São duas linguagens: uma transpilada para C ou C++, para ter desempenho e acesso direto às bibliotecas existentes, e uma interpretada, para iterar rápido. A profundidade é menor que a da engine.
+
+Transpilar para C dispensa a parte final de um compilador (código de máquina, registradores, otimização), que fica em Noção. A parte inicial continua inteira: léxico, sintático, semântico e tipos são o grosso do trabalho nos cursos pesquisados. S1 sobe para Domínio porque projetar uma linguagem melhor que as atuais exige conhecer bem as decisões que elas tomaram.
+
+S9 e S10 não vêm da pesquisa de currículos; decorrem do seu objetivo de usar a linguagem no trabalho diário.
 
 ## 9. Game design
 
@@ -165,12 +175,12 @@ O alvo é uma linguagem interpretada, completa e documentada. Compilar para cód
 
 | Código | Requisito | Alvo |
 |---|---|---|
-| O1 | Comunicação visual: cor, composição, tipografia | Competência |
+| O1 | Direção de arte: julgar estilo, cor, composição e coerência visual | Competência |
 | O2 | Produção de assets 2D e 3D e animação | Noção |
 | O2 | Integração de assets na engine | Competência |
 | O3 | Som e música | Noção |
 
-O1 é Competência porque dirigir a arte de terceiros e montar página de loja exigem esse olho, mesmo sem produzir os assets.
+O1 é Competência como capacidade de julgamento, não de execução: decidir o estilo do jogo, avaliar o que um artista entrega e montar a página de loja. A execução técnica fica de fora.
 
 ## 11. Produção
 
@@ -211,7 +221,7 @@ U5 e U6 ficam em Noção porque o trabalho em si é de advogado e contador; o se
 | V6 | Criação de conteúdo próprio: vídeo e devlog | Competência |
 | V7 | Métricas | Noção |
 
-V6 está na lista porque você quer o canal. A evidência de que ele vende jogos é fraca; V1 a V4 têm base melhor.
+V6 está na lista porque você quer o canal por razões próprias, além da venda de jogos. Para vender, a evidência a favor do canal é fraca; V1 a V4 têm base melhor.
 
 ## 14. Projetos
 
@@ -232,7 +242,7 @@ A pesquisa encontrou estes itens, mas eles não são requisito para o seu perfil
 
 - Cálculo II, cálculo vetorial, ondas, óptica e termodinâmica (trilha de programação do DigiPen).
 - Teoria da computabilidade e da complexidade além de linguagens formais.
-- Renderização avançada: Vulkan, DirectX 12, ray tracing.
+- Renderização de ponta: ray tracing e técnicas de jogos de grande orçamento.
 - Computação de alto desempenho e aprendizado de máquina (ISART).
 - Modelagem 3D, rigging e composição musical como produção própria.
 - Estudos de jogos em profundidade acadêmica.
