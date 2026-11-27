@@ -2,12 +2,15 @@
 
 Consolidado em 27/11/2026 a partir dos currículos de 15 escolas e 6 cursos abertos. Os dados brutos estão nos outros arquivos desta pasta, um por escola, com as URLs de origem.
 
+Atualizado em 27/11/2026 com uma segunda coleta, feita em navegador local e em cópias do Internet Archive. Ela está nos arquivos com prefixo `nav-` (lista na seção 6) e trouxe syllabi reais da USC e da NYU, o curso 15-466 da CMU, os módulos da Abertay e as ementas da UnB.
+
 ## Como ler
 
 - Cada item cita entre parênteses onde ele aparece. Item citado por muitas escolas é consenso; item citado por uma só é opcional.
 - Trilha: **[T]** aparece nas trilhas de design e de programação; **[P]** só na de programação; **[D]** só na de design.
 - Cada item tem um código (A1, B2...) para usarmos no diagnóstico.
-- Limite importante: grade e ementa são públicas em quase todas; syllabus com bibliografia, em poucas. Os livros de design vêm de MIT, USC, Utah, CMU e Cornell. Os livros de programação vêm quase só de Sherbrooke e UQAC, porque DigiPen e USC não publicam os seus.
+- Limite importante: grade e ementa são públicas em quase todas; syllabus com bibliografia, em poucas. Os livros de design vêm de MIT, USC, NYU, Utah, CMU e Cornell. Os livros de programação vêm de Sherbrooke, UQAC e, desde a segunda coleta, da USC (TAC 380 e TAC 485); o DigiPen não publica os seus.
+- Os syllabi da USC e da NYU usados aqui são de 2016 a 2025 e vieram de cópias arquivadas; os atuais ficam atrás de login institucional.
 
 ## 1. O que as escolas têm em comum
 
@@ -38,7 +41,7 @@ Consolidado em 27/11/2026 a partir dos currículos de 15 escolas e 6 cursos aber
 - **B1. C e depois C++:** ponteiros, alocação dinâmica, templates, STL. (DigiPen CS 120, 170, 225; USC; ENJMIN USMU0B; Sherbrooke)
 - **B2. Memória e desempenho:** cache, layout de dados, pooling, profiling, leitura de assembly. (DigiPen CS 315 e 391; Sherbrooke INF709; ISART; Cornell)
 - **B3. Concorrência:** threads, sincronização. (DigiPen CS 355; Sherbrooke INF709)
-- **B4. Compiladores e interpretadores:** aparece só como eletiva no DigiPen (CS 375).
+- **B4. Compiladores e interpretadores:** entre as escolas de jogos, aparece só como eletiva no DigiPen (CS 375). Na UnB é obrigatória no bacharelado em Ciência da Computação (CIC0204, que exige Linguagens de Programação, Software Básico e Autômatos e Computabilidade); ementas e bibliografia em `nav-unb.md` e `nav-unb-planos-publicos.md`.
 
 ### C. Matemática e física
 
@@ -58,7 +61,7 @@ Consolidado em 27/11/2026 a partir dos currículos de 15 escolas e 6 cursos aber
 - **D5. Pipeline de assets e ferramentas.** (CMU 15-466; Sherbrooke INF708; Utah GAMES 3010)
 - **D6. UI de jogo, save, múltiplas cenas, build.** (CMU 53-353; DigiPen GAM 120)
 - **D7. Otimização e profiling em engine.** (UQAC 8DJV103; ISART; Cornell)
-- **D8. Construir uma engine:** engine 2D feita em equipe no 1º e 2º ano (DigiPen GAM 150 a 250 e CS 230); componentes de engine (USC TAC 485); motor de física (ISART); jogo sem engine comercial (Cornell, com LibGDX; CMU 15-466, com C++ e OpenGL). [P]
+- **D8. Construir uma engine:** engine 2D feita em equipe no 1º e 2º ano (DigiPen GAM 150 a 250 e CS 230); componentes de engine em C++ com DirectX 11 e HLSL, em 11 laboratórios individuais que vão de biblioteca de matemática a animação, colisão, sistema de jobs e pós-efeitos (USC TAC 485); motor de física (ISART); jogo sem engine comercial (Cornell, com LibGDX; CMU 15-466, com C++ e OpenGL). [P]
 
 ### E. Gráficos [P]
 
@@ -116,7 +119,7 @@ Consolidado em 27/11/2026 a partir dos currículos de 15 escolas e 6 cursos aber
 ### M. UX, pesquisa com usuários e game feel [T; mais fundo em D]
 
 - **M1. UI e UX:** arquitetura de informação, wireframe, usabilidade, acessibilidade. (USC CTIN 401L; DigiPen DES 260; UQAC 8INF242; NYU UT 241; ISART; MIT CMS.611J)
-- **M2. Pesquisa com usuários:** playtest formal, métodos qualitativos e quantitativos. (USC CTIN 391 e 404L; DigiPen DES 270; ENJMIN; ISART)
+- **M2. Pesquisa com usuários:** playtest formal, métodos qualitativos e quantitativos. (USC CTIN 391 e 404L; USC CTIN 489, com dois playtests formais, roteiro, questionário e telemetria; DigiPen DES 270; ENJMIN; ISART)
 - **M3. Game feel:** feedback visual e sonoro, resposta do controle, polimento. (DigiPen DES 365; NYU UT 501; Sheridan Game Asset Creation 3; ISART)
 
 ### N. Estudos de jogos [D]
@@ -134,7 +137,7 @@ Consolidado em 27/11/2026 a partir dos currículos de 15 escolas e 6 cursos aber
 
 - **P1. Escopo e planejamento.** (NYU UT 180; MIT CMS.611J; Utah 3710)
 - **P2. Agile e Scrum:** backlog, sprints, estimativa, riscos. (MIT CMS.611J; UQAC 8IFG147; Sherbrooke INF704; Utah capstone)
-- **P3. Marcos de produção:** conceito, protótipo, vertical slice, alpha, beta, gold. (Utah 3710; Cornell; CMU 53-472; ENJMIN; Rubika; DigiPen GAM 300 a 375)
+- **P3. Marcos de produção:** conceito, protótipo, vertical slice, alpha, beta, gold. (Utah 3710; Cornell; CMU 53-472 e 15-466; USC CTIN 489; ENJMIN; Rubika; DigiPen GAM 300 a 375)
 - **P4. QA, polimento e postmortem.** (Utah; MIT CMS.611J; CMU 53-472)
 - **P5. Trabalho em equipe multidisciplinar:** papéis, feedback, conflito. (CMU BVW e 53-471; MIT; ENJMIN; Rubika; DigiPen)
 - **P6. Documentação técnica e de design.** (Cornell; ISART; Rubika)
@@ -144,16 +147,18 @@ Consolidado em 27/11/2026 a partir dos currículos de 15 escolas e 6 cursos aber
 - **Q1. Modelos de negócio, pitch, financiamento, propriedade intelectual.** (USC CTIN 458 e 497; NYU UT 503; MIT CMS.608; ISART; ENJMIN US3333)
 - **Q2. Publicação e marketing:** trailer, materiais de loja, lançamento. (Utah 3710; DigiPen GAM 375; MIT CMS.611J; CMU 53-472)
 - **Q3. Portfólio e perfil profissional.** (DigiPen GAM 400/450; Sheridan; NYU Survival Skills; ENJMIN)
+- Na USC, CTIN 458 é inteira a construção de um pitch deck ao longo do semestre: mercado, cliente, visão, monetização, marketing, custo e cronograma (`nav-usc-syllabi-design.md`).
+- Para publicar na Steam, as regras oficiais de taxa por app, pagamento e retenção de imposto estão em `nav-steamworks.md`. É registro de fonte, não orientação fiscal.
 - Criação de conteúdo e construção de comunidade não aparecem como requisito em nenhuma escola pesquisada.
 
 ### R. A escada de projetos [T]
 
 | Degrau | O que é | Exemplos |
 |---|---|---|
-| R1 | Jogos analógicos em equipe pequena | USC CTIN 488; NYU UT 150; MIT CMS.608 (3 jogos: cartas, tabuleiro, cliente) |
-| R2 | Clones e protótipos digitais solo, de 1 semana cada | NYU UT 120 (3 clones) e Major Studio (5 protótipos de 1 semana); Harvard GD50 (12 clássicos); Utah 3710 (protótipo individual) |
+| R1 | Jogos analógicos em equipe pequena | USC CTIN 488 (variação de um jogo de cartas, projeto de mecânicas e projeto final, cada um iterado em 2 a 4 versões com playtest); NYU UT 150 (cerca de 8 projetos por semestre); MIT CMS.608 (3 jogos: cartas, tabuleiro, cliente) |
+| R2 | Clones e protótipos digitais solo ou em dupla, de 1 semana cada | NYU UT 120 (3 clones) e Major Studio (5 protótipos de 1 semana); USC TAC 380 (12 laboratórios semanais em C++ que recriam clássicos, de Pong a Mario Kart); USC CSCI 426 (8 protótipos semanais em Unity, em duplas rotativas); CMU 15-466 (6 jogos pequenos sobre um código base em C++ e OpenGL); Harvard GD50 (12 clássicos); Utah 3710 (protótipo individual) |
 | R3 | Vários jogos pequenos em equipe, de 2 a 4 semanas | CMU 53-471 (4 jogos num semestre); CMU BVW (cerca de 5, em rodadas de 2 semanas); MIT CMS.611J (4 jogos); Rubika (2 por semestre) |
-| R4 | Um jogo de um semestre com marcos formais | Utah 3710; Cornell CS 3152; CMU 53-472; USC CTIN 489L |
+| R4 | Um jogo de um semestre com marcos formais | Utah 3710; Cornell CS 3152; CMU 53-472; USC CTIN 489L (em dupla, em Unity: ideação, vertical slice, alpha, beta, release candidate, postmortem e trailer); CMU 15-466 (jogo final em grupos de 3 a 4, na segunda metade do semestre) |
 | R5 | Projeto final de 2 semestres, polido e publicável | USC CTIN 491L e 493L; Utah capstone; NYU Capstone; DigiPen GAM 300 a 375; Rubika (10 meses); ENJMIN (vertical slice) |
 | R6 | Peça de portfólio individual | DigiPen GAM 400/450; NYU Capstone (pode ser solo) |
 
@@ -163,9 +168,13 @@ Consolidado em 27/11/2026 a partir dos currículos de 15 escolas e 6 cursos aber
 
 | Livro | Onde aparece |
 |---|---|
-| Fullerton, *Game Design Workshop* | USC (CTIN 488, 541); MIT CMS.608, 611J e 301; Cornell (texto principal) |
+| Fullerton, *Game Design Workshop* | USC (CTIN 488, obrigatório na 5ª edição em 2024-25, lido quase inteiro ao longo do semestre; CTIN 541); MIT CMS.608, 611J e 301; Cornell (texto principal) |
 | Brathwaite & Schreiber, *Challenges for Game Designers* | MIT CMS.608 (livro-texto), 611J e 301; Cornell |
-| Salen & Zimmerman, *Rules of Play* | USC CTIN 541; MIT CMS.608; Cornell; Utah (opcional) |
+| Salen & Zimmerman, *Rules of Play* | NYU UT 150 (2016, 2019 e 2022); USC CTIN 541; MIT CMS.608; Cornell; Utah (opcional) |
+| Salen & Zimmerman (eds.), *The Game Design Reader* | NYU UT 150 (2016, 2019 e 2022) |
+| Lemarchand, *A Playful Production Process* | USC CTIN 489 (obrigatório, 2025; guia o semestre do protótipo ao postmortem) |
+| Zimmerman, *The Rules We Break* | USC CTIN 488 (obrigatório, 2024-25) |
+| Upton, *Situational Game Design* | USC CTIN 488 (obrigatório, 2024-25) |
 | Schell, *The Art of Game Design* | CMU 53-471; Sherbrooke INF712; Cornell; Utah (sugerido) |
 | Koster, *A Theory of Fun for Game Design* | Utah 3710 (2017); Cornell |
 | Bond, *Introduction to Game Design, Prototyping, and Development* | Utah 3710 (obrigatório) |
@@ -179,12 +188,15 @@ Consolidado em 27/11/2026 a partir dos currículos de 15 escolas e 6 cursos aber
 | Livro | Onde aparece |
 |---|---|
 | Nystrom, *Game Programming Patterns* | Sherbrooke INF708 (obrigatório) e INF712 |
-| Gregory, *Game Engine Architecture* | Sherbrooke INF700 e INF708 |
+| Madhav, *Game Programming in C++* | USC TAC 380 (obrigatório desde 2019; em 2016 era *Game Programming Algorithms and Techniques*, do mesmo autor) |
+| Gregory, *Game Engine Architecture* | USC TAC 485 (obrigatório, 3ª edição, 2022 e 2025); Sherbrooke INF700 e INF708 |
+| Ericson, *Real-Time Collision Detection* | USC TAC 485 (opcional) |
 | Millington & Funge, *Artificial Intelligence for Games* | Sherbrooke INF781; UQAC 8IAR125 |
-| Buckland, *Programming Game AI by Example* | UQAC 8IAR125 |
+| Buckland, *Programming Game AI by Example* | UQAC 8IAR125; UnB CIC0191 |
+| Rabin, *Introduction to Game Development* | UnB CIC0191 |
 | Akenine-Möller et al., *Real-Time Rendering* | Sherbrooke INF707 e INF713 |
 | Lengyel, *Mathematics for 3D Game Programming and Computer Graphics* | Sherbrooke INF706 |
-| Meyers (*Effective C++*), Stroustrup, Josuttis, Sutter, Williams | Sherbrooke INF709 e INF737 |
+| Meyers (*Effective C++*), Stroustrup, Josuttis, Sutter, Williams | Sherbrooke INF709 e INF737; USC TAC 485 (Meyers, opcional) |
 | Fowler, *Refactoring* | MIT CMS.611J; Sherbrooke INF704 |
 
 ## 4. Ordem em que as escolas ensinam
@@ -211,8 +223,31 @@ Consolidado em 27/11/2026 a partir dos currículos de 15 escolas e 6 cursos aber
 
 ## 6. O que a pesquisa não cobre
 
-- Syllabi atuais da USC e da NYU ficaram inacessíveis (os sites web-app.usc.edu e wikis.nyu.edu não abriram neste ambiente).
+Situação depois da segunda coleta (27/11/2026):
+
+- **USC.** Os syllabi atuais ficam em um sistema com login institucional e o endereço antigo dos PDFs foi desativado. Foram lidos syllabi arquivados de CTIN 190, 458, 488 e 489, ITP/TAC 380 e 485 e CSCI 426 (2016 a 2025), mais o site público de TAC 380 de 2026. Não há nada público de CSCI 522 nem de CTIN 289, 389, 491L e 497.
+- **NYU.** A wiki exige login da NYU. Intro to Game Design está coberta em três versões (2016, 2019 e 2022). De Games 101, Intro to Game Studies e Major Studio só existem as descrições oficiais.
+- **CMU.** O handbook do ETC (ano 2024-25) foi obtido pelo Internet Archive. O syllabus atual de Building Virtual Worlds não é público; o formato do curso vem de um artigo de 2007. Do 15-466, o cronograma e os jogos estão completos, mas o texto de 11 das 13 lições não foi lido.
+- **UnB.** Ementa, pré-requisitos e bibliografia das quatro disciplinas estão coletados, com a bibliografia atualizada do projeto pedagógico de 2026. O plano de ensino de cada turma (cronograma, avaliações, trabalhos) só abre para matriculados; os trabalhos conhecidos vêm de repositórios de alunos, fonte não oficial.
+- **Abertay.** Os módulos dos dois cursos têm descrição e conteúdo, mas o site não mostra créditos, avaliação nem bibliografia.
+- **Rubika.** Não publica lista de disciplinas; a versão em inglês do site não abriu.
 - DigiPen, Sheridan, Abertay, Rubika e ISART não publicam bibliografia.
-- O handbook do mestrado do CMU ETC e o syllabus de Building Virtual Worlds não foram obtidos.
-- Os planos de curso de Sherbrooke e UQAC são de 2019 a 2024; o syllabus da USC lido na íntegra é de 2012.
+- Os planos de curso de Sherbrooke e UQAC são de 2019 a 2024.
+- Em vários syllabi extraídos de PDF a tabela do cronograma saiu com colunas embaralhadas. Livros, projetos e pesos de nota são confiáveis; a semana exata de cada tópico, nem sempre. Cada arquivo `nav-` marca esses trechos.
 - Cada arquivo de escola tem uma seção "Lacunas" com o que ficou marcado como não encontrado ou não verificado.
+
+Arquivos da segunda coleta:
+
+| Arquivo | Conteúdo |
+|---|---|
+| `nav-usc-syllabi.md` | Descrições e pré-requisitos do catálogo 2026-27 |
+| `nav-usc-syllabi-publicos.md` | TAC 380 de 2026 e a lista de capturas arquivadas |
+| `nav-usc-syllabi-design.md` | Syllabi de CTIN 190, 458, 488 e 489 |
+| `nav-usc-syllabi-programacao.md` | Syllabi de ITP/TAC 380 e 485 e CSCI 426 |
+| `nav-nyu-syllabi.md`, `nav-nyu-syllabi-publicos.md`, `nav-nyu-ut150-la-2022.md` | Intro to Game Design em 2019, 2016 e 2022 |
+| `nav-cmu-15466.md`, `nav-cmu-lacunas.md` | Cronograma, jogos e código base do 15-466; Building Virtual Worlds e Visual Story |
+| `nav-cmu-etc-handbook.md` | Handbook e estrutura do mestrado do ETC |
+| `nav-abertay-modulos.md` | Módulos dos dois cursos |
+| `nav-rubika.md` | Estrutura dos cursos e admissão |
+| `nav-unb.md`, `nav-unb-planos.md`, `nav-unb-planos-publicos.md` | Ementas, docentes, bibliografia atual e trabalhos conhecidos |
+| `nav-steamworks.md` | Regras oficiais de receita, pagamento e imposto |
