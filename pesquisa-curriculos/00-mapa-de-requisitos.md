@@ -149,7 +149,7 @@ Atualizado em 27/11/2026 com uma segunda coleta, feita em navegador local e em c
 - **Q3. Portfólio e perfil profissional.** (DigiPen GAM 400/450; Sheridan; NYU Survival Skills; ENJMIN)
 - Na USC, CTIN 458 é inteira a construção de um pitch deck ao longo do semestre: mercado, cliente, visão, monetização, marketing, custo e cronograma (`nav-usc-syllabi-design.md`).
 - Para publicar na Steam, as regras oficiais de taxa por app, pagamento e retenção de imposto estão em `nav-steamworks.md`. É registro de fonte, não orientação fiscal.
-- Criação de conteúdo e construção de comunidade não aparecem como requisito em nenhuma escola pesquisada.
+- Criação de conteúdo e construção de comunidade não aparecem como requisito em nenhuma escola de jogos pesquisada. O que existe fora delas está na área V.
 
 ### R. A escada de projetos [T]
 
@@ -161,6 +161,64 @@ Atualizado em 27/11/2026 com uma segunda coleta, feita em navegador local e em c
 | R4 | Um jogo de um semestre com marcos formais | Utah 3710; Cornell CS 3152; CMU 53-472; USC CTIN 489L (em dupla, em Unity: ideação, vertical slice, alpha, beta, release candidate, postmortem e trailer); CMU 15-466 (jogo final em grupos de 3 a 4, na segunda metade do semestre) |
 | R5 | Projeto final de 2 semestres, polido e publicável | USC CTIN 491L e 493L; Utah capstone; NYU Capstone; DigiPen GAM 300 a 375; Rubika (10 meses); ENJMIN (vertical slice) |
 | R6 | Peça de portfólio individual | DigiPen GAM 400/450; NYU Capstone (pode ser solo) |
+
+### S. Linguagens de programação e compiladores [P; fora das escolas de jogos]
+
+Fonte: `compiladores-e-linguagens.md` e `nav-unb.md`. Nas escolas de jogos só aparece como eletiva (B4); em ciência da computação é disciplina padrão.
+
+- **S1. Conceitos de linguagens:** variáveis, escopo, tipagem, abstração, paradigmas. (UnB CIC0093; USP MAC0316; UW CSE 341; Brown CSCI 1730)
+- **S2. Linguagens formais e autômatos:** linguagens regulares e livres de contexto, gramáticas, autômatos finitos e com pilha. (UnB CIC0161; USP SCC0205 e MAC0414; Stanford CS103)
+- **S3. Análise léxica e sintática:** descendente e ascendente. (Stanford CS143; MIT 6.110; CMU 15-411; Cornell CS 4120; UnB CIC0204; USP SCC0217)
+- **S4. Análise semântica e sistemas de tipos.** (os mesmos; CMU 15-312)
+- **S5. Interpretadores.** (Brown CSCI 1730; USP MAC0316; MIT 6.110, que recomenda *Crafting Interpreters*)
+- **S6. Representação intermediária e geração de código.** (Stanford; MIT; CMU, para x86-64; Cornell; UnB CIC0204)
+- **S7. Otimização e alocação de registradores.** (MIT; CMU; Cornell)
+- **S8. Ambiente de execução e coleta de lixo.** (Stanford; Cornell; CMU)
+- **Pré-requisitos típicos:** estruturas de dados e algoritmos (A3, A4), organização de computadores com assembly (A7) e linguagens formais (S2). Na UnB, Compiladores é obrigatória no 7º período e exige Linguagens de Programação, Software Básico e Autômatos e Computabilidade.
+- **Formato dos projetos:** um compilador completo para uma linguagem didática, em 4 a 6 etapas (Stanford, MIT, CMU, Cornell). Na USP São Carlos (SCC0217) o aluno define a própria linguagem.
+
+### T. Arquitetura de engine [P]
+
+Fonte: `engines.md`, `nav-usc-syllabi-programacao.md` e `nav-cmu-15466.md`. Detalha o item D8.
+
+- **T1. Game loop e tempo.** (Chalmers TDA572; NC State CSC 481; USP MAC0346; UFMG DCC192)
+- **T2. Modelo de objetos:** componentes, ECS, grafo de cena. (Cornell CS 4152; USC TAC 485; Chalmers; NC State; USP; UFMG)
+- **T3. Renderização 2D e 3D sobre OpenGL ou DirectX.** (CMU 15-466; Cornell; USC TAC 485; Pomona CSCI 181G; USP; UFMG)
+- **T4. Física e colisão.** (CMU; USC TAC 485; Chalmers; USP; UFMG)
+- **T5. Áudio.** (CMU; Cornell; USP; UFMG)
+- **T6. Input.** (USC; NC State; USP)
+- **T7. Gerência de recursos, pipeline de assets e serialização.** (CMU; NC State; USP; UnB CIC0191)
+- **T8. Scripting embutido.** (NC State; USP)
+- **T9. Rede.** (CMU; Cornell; NC State; USP)
+- **T10. Ferramentas e editor.** (CMU; Pomona; USP)
+- **T11. Memória, multithreading e sistema de jobs.** (NC State; Cornell; USC TAC 485)
+- **Pré-requisitos típicos:** programação orientada a objetos em C++ (B1), computação gráfica (E2) e um curso básico de programação de jogos antes do de engine (USC TAC 380 antes de TAC 485; Cornell CS 3152 antes de CS 4152).
+- **Formato dos projetos:** recriar clássicos individualmente e depois um jogo em grupo (UFMG; USC TAC 380); engine própria seguida de um jogo (NC State; Pomona; UnB CIC0191, com C++ e SDL, segundo fontes não oficiais); estender uma engine didática (Chalmers; Cornell).
+
+### U. Negócio e gestão de estúdio
+
+Fonte: `negocio-e-gestao.md`, `nav-steamworks.md` e `nav-usc-syllabi-design.md`. Detalha Q1.
+
+- **U1. Modelos de negócio e análise de mercado.** (NYU UT 503; USC CTIN 458; Cologne Game Lab)
+- **U2. Pitch e plano de negócio.** (USC CTIN 458 e 497; NYU UT 503; Cologne; Glyndŵr GME704)
+- **U3. Orçamento e cálculo de custo de projeto.** (USC CTIN 458; Cologne; UQAC 8IFG147) Fluxo de caixa e precificação não aparecem como tópico em nenhuma ementa lida.
+- **U4. Financiamento:** investidores, editais, crowdfunding, publishers. (NYU; USC; Cologne; Glyndŵr)
+- **U5. Contratos e propriedade intelectual.** (USC CTIN 458; Cologne) Gestão de freelancers não aparece em nenhuma ementa lida.
+- **U6. Abrir empresa e tributação.** (USC CTIN 497) No Brasil: o MEI não cobre desenvolvimento de jogos; o Simples Nacional enquadra a atividade pelo fator r; a Lei 14.852/2024 abre leis de incentivo para jogos.
+- **U7. Regras comerciais das plataformas.** Steam: taxa de US$ 100 por jogo, pagamento mensal em dólar por transferência internacional, retenção de até 30% sobre a parcela de vendas nos EUA para países sem tratado tributário; o Brasil não consta na lista de tratados da Receita americana.
+- **U8. Gestão de equipe e liderança.** (Sherbrooke INF704; UQAC 8IFG147; SMU Guildhall)
+
+### V. Marketing e comunidade
+
+Fonte: `marketing-e-comunidade.md`. Detalha Q2. Quase não há ensino formal; a base é documentação oficial das plataformas e dados de praticantes.
+
+- **V1. Página de loja, wishlists, demo e festivais.** (documentação do Steamworks; Cologne Game Lab) Evidência forte para as regras, média para o efeito.
+- **V2. Planejamento de lançamento:** prazos de revisão, página "em breve", calendário de festivais. (Steamworks)
+- **V3. Escolha do jogo como decisão de marketing:** gênero e apelo visual. (dados de praticantes; palestra da GDC 2026, lida só pela descrição)
+- **V4. Contato com criadores de conteúdo e imprensa.** (dados de praticantes; evidência média, de correlação)
+- **V5. Gestão de comunidade:** Discord, moderação, comunicados e notas de atualização. (documentação do Discord; descrições do cargo de community manager)
+- **V6. Criação de conteúdo próprio:** vídeo, devlog, streaming. (Full Sail; eletivas da USC e da NYU) Evidência fraca de efeito em vendas: sem estudo sistemático, e os casos publicados apontam efeito pequeno e lento.
+- **V7. Métricas:** conversão de wishlist, retenção de vídeo, indicadores de comunidade. (Steamworks; YouTube; descrições de cargo)
 
 ## 3. Bibliografia
 
@@ -198,6 +256,28 @@ Atualizado em 27/11/2026 com uma segunda coleta, feita em navegador local e em c
 | Lengyel, *Mathematics for 3D Game Programming and Computer Graphics* | Sherbrooke INF706 |
 | Meyers (*Effective C++*), Stroustrup, Josuttis, Sutter, Williams | Sherbrooke INF709 e INF737; USC TAC 485 (Meyers, opcional) |
 | Fowler, *Refactoring* | MIT CMS.611J; Sherbrooke INF704 |
+
+### Linguagens e compiladores
+
+| Livro | Onde aparece |
+|---|---|
+| Aho et al., *Compilers: Principles, Techniques, and Tools* | UnB CIC0204 (básica); Cornell CS 4120; MIT 6.110; USP ACH2087, SCC0217 e SCC0605 |
+| Louden, *Compiladores: princípios e práticas* | USP ACH2087 (livro-texto), SCC0217 e SCC0605; UnB CIC0204 (complementar) |
+| Cooper & Torczon, *Engineering a Compiler* | Cornell CS 4120; MIT 6.110 |
+| Appel, *Modern Compiler Implementation* | Cornell CS 4120; MIT 6.035 e 6.110 |
+| Nystrom, *Crafting Interpreters* | MIT 6.110 (recomendação padrão) |
+| Sipser, *Introduction to the Theory of Computation* | UnB CIC0161; USP MAC0414, SCC0205 e SCC0605 |
+| Krishnamurthi, *Programming Languages: Application and Interpretation* | Brown CSCI 1730 |
+
+### Negócio e produção
+
+| Livro | Onde aparece |
+|---|---|
+| van Dreunen, *One Up* | NYU UT 503 (obrigatório, 2024) |
+| Josef, Van Lepp & Carper, *The Business of Indie Games* | Glyndŵr GME704 (leitura essencial) |
+| Lipson & Brain, *Game Development Business and Legal Guide* | Cologne Game Lab (recomendado) |
+| Keith, *Agile Game Development* | MIT CMS.611J; CCSU CS 415 (obrigatório); UMBC; Cologne |
+| Osterwalder & Pigneur, *Business Model Generation*; Fitzpatrick, *The Mom Test* | Cologne Game Lab (recomendados) |
 
 ## 4. Ordem em que as escolas ensinam
 
