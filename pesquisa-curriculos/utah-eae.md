@@ -116,8 +116,8 @@ Todos em utah.instructure.com, instrutor principal Matt Anderson, MFA (salvo ind
 
 ### Outros
 - **EAE 2700 Intro to Videogames** (Spring 2018): https://utah.instructure.com/courses/477992 corresponde ao 3720; o 2700 é https://utah.instructure.com/courses/477991/assignments/syllabus (cronograma semanal: história dos videogames sem. 1-5, games in society 6-9, game design 11-15). Opcional: **Katie Salen e Eric Zimmerman, Rules of Play: Game Design Fundamentals**.
-- **GAMES 6050 Game Systems Design** (Fall 2025): https://utah.instructure.com/courses/1178410/assignments/syllabus — 16 semanas (heurísticas, planilhas, componentes de sistemas, progressão, curvas e tiers, recompensas, Machinations, aleatoriedade, balanceamento, economia); sem livro.
-- **GAMES 6900-004 Gameplay Content Design** (Fall 2025): https://utah.instructure.com/courses/1170619/assignments/syllabus — calabouços, side quests, town; sem livro.
+- **GAMES 6050 Game Systems Design** (Fall 2025): https://utah.instructure.com/courses/1170619/assignments/syllabus — 16 semanas (heurísticas, planilhas, componentes de sistemas, progressão, curvas e tiers, recompensas, Machinations, aleatoriedade, balanceamento, economia); sem livro.
+- **GAMES 6900-004 Gameplay Content Design** (Fall 2025): https://utah.instructure.com/courses/1178410/assignments/syllabus — calabouços, side quests, town; sem livro.
 
 ### Livros que aparecem nos syllabi do Utah
 Bond (Intro to Game Design, Prototyping, and Development); Koster (A Theory of Fun; Postmortems); Schell (Art of Game Design, só sugerido); Salen & Zimmerman (Rules of Play, opcional); McGonigal (Reality is Broken); Sharp (Works of Game); Cutting (Missions for Thoughtful Gamers); Rabin, S. (Introduction to Game Development, sugerido).
